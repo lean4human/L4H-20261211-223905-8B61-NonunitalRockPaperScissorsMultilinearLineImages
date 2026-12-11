@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-223905-8B61-NonunitalRockPaperScissorsMultilinearLineImages",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(F\\) be a field of characteristic different from \\(3\\), and let \\(\\omega\\in F\\) be a primitive cube root of unity. Let \\(\\widetilde M\\) be the three-dimensional commutative nonassociative algebra over \\(F\\) with basis \\(P,R,S\\). The basis elements are idempotent and their mixed products are \\(PR=P\\), \\(RS=R\\), and \\(SP=S\\), extended bilinearly. Define\n\\[\n\\begin{aligned}\nU &= \\frac{1+2\\omega}{3}(P+\\omega R+\\omega^2 S),\\\\\nV &= \\frac{1+2\\omega^2}{3}(P+\\omega^2 R+\\omega S).\n\\end{aligned}\n\\]\nFor every such field \\(F\\) and every such choice of \\(\\omega\\), do there exist commutative nonassociative multilinear polynomials \\(p_U\\) and \\(p_V\\) over \\(F\\), possibly in different positive numbers of variables, with\n\\[\n\\operatorname{Im}_{\\widetilde M}(p_U)=\\langle U\\rangle_F,\n\\qquad\n\\operatorname{Im}_{\\widetilde M}(p_V)=\\langle V\\rangle_F?\n\\]\nEach image is the set of actual values when all inputs range over \\(\\widetilde M\\). The angle brackets denote the line of all scalar multiples over \\(F\\).",
+          "title": "One-dimensional multilinear images in the nonunital rock-paper-scissors algebra",
+          "value": "This asks whether each of the two candidate eigenlines can occur as an entire image of a multilinear polynomial in the nonunital algebra."
+        },
+        "zh": {
+          "statement": "设 \\(F\\) 是特征不等于 \\(3\\) 的域，并取本原三次单位根 \\(\\omega\\in F\\)。令 \\(\\widetilde M\\) 为 \\(F\\) 上以 \\(P,R,S\\) 为基的三维交换非结合代数。三个基向量均为幂等元，混合乘积为 \\(PR=P\\)、\\(RS=R\\) 和 \\(SP=S\\)，乘法按双线性延拓。定义\n\\[\n\\begin{aligned}\nU &= \\frac{1+2\\omega}{3}(P+\\omega R+\\omega^2 S),\\\\\nV &= \\frac{1+2\\omega^2}{3}(P+\\omega^2 R+\\omega S).\n\\end{aligned}\n\\]\n对每个满足条件的域 \\(F\\) 及每个这样的 \\(\\omega\\)，是否存在 \\(F\\) 上的交换非结合多线性多项式 \\(p_U\\) 和 \\(p_V\\)，使得\n\\[\n\\operatorname{Im}_{\\widetilde M}(p_U)=\\langle U\\rangle_F,\n\\qquad\n\\operatorname{Im}_{\\widetilde M}(p_V)=\\langle V\\rangle_F?\n\\]\n两个多项式各自的变量数为正，可以不同。每个像都是所有输入在 \\(\\widetilde M\\) 中取值时得到的实际值集。尖括号表示在 \\(F\\) 上所有标量倍数组成的直线。",
+          "title": "无幺石头剪刀布代数的一维多线性像",
+          "value": "本题要求判定无幺代数的多线性像分类中，两条候选一维直线能否分别作为实际取值的整个像。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sergey Malev",
+          "Coby Pines"
+        ],
+        "locator": "Section Six, page nine, the question about the second and third cases immediately after Theorem Twelve. Section Six, pages six through eight, specifies the field assumptions and the algebra. Section Two, pages two and three, defines the multiplication and polynomial evaluation.",
+        "path": "README.md",
+        "prior_credit": "Sergey Malev and Coby Pines posed the question about realizing both eigenlines and identified the candidate lines in Theorem Twelve of their preprint.",
+        "revision": "8112d575a5fb94a06a1e40ce7b1b250a9e9cea73",
+        "sha256": "1bae01bad3932478860765ff18d2d70ca3c539ac956afcc7cc7714c0bd40ee78"
+      },
+      "state": "preparing",
+      "target_digest": "b707879c0efb97e5f45defee4f60aa14ca78657e9ab8c75d72dd7e00ac0b0dc2"
+    }
+  }
 }
