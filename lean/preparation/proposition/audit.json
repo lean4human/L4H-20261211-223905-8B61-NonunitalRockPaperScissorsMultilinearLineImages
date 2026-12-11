@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Fields of characteristic three are excluded. Characteristic two is permitted when the field contains a primitive cube root.",
+      "clause": "field-and-root",
+      "conclusion": "The target makes the two existence claims conditional on the same field and the same chosen root.",
+      "definitions": "A root whose third power is one and which differs from one has multiplicative order three.",
+      "dependencies": "The root and the numeral three use the given field structure, which also supplies the inverses for the displayed normalizations.",
+      "hypotheses": "The numeral three is required to be nonzero in the field, and the chosen root must satisfy both primitive-root conditions.",
+      "nonvacuity": "The field with seven elements and the residue class of two satisfy all three Lean antecedents.",
+      "quantifiers": "Every field and every chosen root in that field are quantified before either witness polynomial.",
+      "scope_and_credit": "The root convention comes from Section Three and the field restrictions from the opening of Section Six by Malev and Pines.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero, all basis vectors and their arbitrary linear combinations are valid inputs. The paper and scissors basis product agrees with the reversed order in Section Two.",
+      "clause": "nonunital-algebra",
+      "conclusion": "Paper with rock gives paper, rock with scissors gives rock, and scissors with paper gives scissors, in both orders.",
+      "definitions": "The coordinates are paper, rock and scissors in order. The diagonal terms encode idempotence and the six mixed terms encode commutative basis products.",
+      "dependencies": "Section Two defines the basis products and the scalar part. Section Six identifies the nonunital algebra as the kernel of that scalar part.",
+      "hypotheses": "The multiplication extends the basis table bilinearly. The scalar coefficient of the unit is zero throughout the domain.",
+      "nonvacuity": "Each basis element squares to itself under the coordinate formula. The three basis vectors lie in the scalar-part kernel.",
+      "quantifiers": "For every admissible field the algebra consists of all triples of elements of that field, with unrestricted triples as inputs.",
+      "scope_and_credit": "This is the three-dimensional subalgebra specified by Malev and Pines, with the trace-zero plane appearing as a separate subalgebra inside it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A word that underflows or fails to leave one vector is rejected. A single leaf represents a term in one variable. An empty term list evaluates to zero.",
+      "clause": "multilinear-polynomial",
+      "conclusion": "Each valid term represents a binary bracket tree with every input used once. Multiplying by field coefficients and summing yields the polynomial evaluation.",
+      "definitions": "A variable token pushes the selected vector. A multiplication token combines the top two vectors. Ending with exactly one vector encodes a bracketed monomial.",
+      "dependencies": "The evaluator uses list folding and the bilinear product. Shape validity makes the fallback value immaterial at every actual input.",
+      "hypotheses": "Each variable occurs once in each valid monomial. Evaluating the word on zero inputs checks stack shape because token validity is independent of input coordinates.",
+      "nonvacuity": "Every bracket tree has a postfix representation. Switching the children of a product preserves evaluation because the coordinate product is commutative.",
+      "quantifiers": "Each witness has a positive arity, a finite list of coefficients and monomials, and a validity condition quantified over every term and variable.",
+      "scope_and_credit": "Section Two gives the evaluation and multilinearity conventions, and Section Five describes the commutative bracketed monomials used by the authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Choosing the other primitive root exchanges the two generators. In characteristic two the normalizing numerators both reduce to one.",
+      "clause": "two-eigenline-generators",
+      "conclusion": "Pointwise field scaling produces precisely the two normalized generators given in Section Six. Their lines are the second and third cases of Theorem Twelve.",
+      "definitions": "The first vector has coordinates one, the root and its square before normalization. The second vector exchanges the last two coordinates and uses the squared root for normalization.",
+      "dependencies": "The normalization and coordinate order agree with Section Six and the paper, rock and scissors basis from Section Two.",
+      "hypotheses": "Division by three is defined. The primitive-root relations give that the root and its square sum to negative one.",
+      "nonvacuity": "The two normalizing numerators multiply to three. Both are nonzero, so the first coordinate of each normalized generator is nonzero.",
+      "quantifiers": "The two vectors are defined using the same already quantified field and root in each instance.",
+      "scope_and_credit": "Malev and Pines give these vectors as a basis of the zero-trace plane. The frozen target uses their lines as candidate images in the nonunital algebra.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Witnesses may have equal or different arities. Swapping the primitive root swaps the two obligations.",
+      "clause": "independent-witnesses",
+      "conclusion": "The proposition asserts positive realizability of both lines. A proof must provide both existential claims, and a disproof must refute their universal conjunction.",
+      "definitions": "Each occurrence of realizes has its own arity, term count, coefficients and bracketed monomials.",
+      "dependencies": "The last line instantiates the same polynomial range definition for each vector, with independent existential binders in both applications.",
+      "hypotheses": "Each witness uses the shared admissible field, the same nonunital algebra and a strictly positive number of variables.",
+      "nonvacuity": "Both vectors have nonzero scaling factors. Their unscaled direction vectors have first coordinate one and distinct second coordinates, so they generate different lines.",
+      "quantifiers": "For each field and root the conjunction requires an existential witness for each line. The existential arities are chosen independently.",
+      "scope_and_credit": "The authors ask whether each of the second and third cases occurs in the first sentence after Theorem Twelve, independently of their following surjectivity question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero scalar belongs to each line and zero inputs give zero. A zero polynomial cannot realize a line with a nonzero generator.",
+      "clause": "equality-of-actual-images",
+      "conclusion": "Set equality requires every output to lie on the specified line and every vector of the line to occur as an output.",
+      "definitions": "The left range is the finite sum of evaluated monomials. The right range consists of all field multiples of the chosen generator.",
+      "dependencies": "Both ranges are ordinary sets of field-valued coordinate vectors. The target does not require a topological or algebraic closure operation.",
+      "hypotheses": "The inputs are arbitrary triples in every argument, and syntactic validity ensures that each accepted monomial evaluates at every tuple.",
+      "nonvacuity": "Taking the scalar one puts the generator in the right-hand range, so equality demands a genuine nonzero value for each witness.",
+      "quantifiers": "The first range runs over all input tuples in the nonunital algebra. The second range runs over every scalar in the same field.",
+      "scope_and_credit": "The actual image is defined in Section Two. The lines in cases two and three of Theorem Twelve are the exact images whose realizability is asked in Section Six.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "524ac22bdb85d13208dc00084050ebe872272c7e0dc3f087335156265ae8d97f",
+  "repository": "lean4human/L4H-20261211-223905-8B61-NonunitalRockPaperScissorsMultilinearLineImages",
+  "reviewer_operation": "site-review-TO3z_HQmSG5BAPWM1WSq2kZrMfCST7Tlzr6fyZPDHVY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Two defines multiplication, actual evaluation and multilinearity. Section Three specifies the primitive cube root, and Section Six supplies the field restrictions, normalized eigenvectors and scalar-part kernel. The first sentence after Theorem Twelve asks whether the line in each of its second and third cases can occur. The clauses cover both witnesses, their full sets of values and the field conditions. The separate question about surjectivity of a dense image begins in the following sentence. Conjecture Thirteen concerns one-variable homogeneous polynomials on the unital algebra.",
+  "source_digest": "1bae01bad3932478860765ff18d2d70ca3c539ac956afcc7cc7714c0bd40ee78",
+  "target_id": "proposition"
+}
